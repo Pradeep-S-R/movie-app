@@ -1,0 +1,19 @@
+.react-player-container {
+    height: 90vh; /* Takes up 90% of the display window height */
+    width: 100vw;
+    background-color: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    padding: 20px;
+}
+
+.native-iframe-player {
+    max-width: 1200px; /* Restricts it from over-stretching on ultra-wide screens */
+    max-height: 675px; /* Perfect 16:9 cinematic aspect ratio constraint */
+    width: 100%;
+    height: 100%;
+    border-radius: 12px;
+    box-shadow: 0px 4px 20px rgba(255, 255, 255, 0.1);
+}
